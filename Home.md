@@ -8,7 +8,7 @@ ________________________________________________________________________________
 
 ## **Título:**  
 ## The Events ##
-______________________________________________________________________________________________________________________________________
+__________________________________________________________________________________________________________________________
 
 ## **Proposta:** 
 Criar um Sistema *web* que possibilita ao Administrador criar eventos. Nesse Sistema, eventos terão informações como nome, data e local, o Administrador poderá criar posts informando os usuários e esses usuários secundários poderão acessar e confirmar presença e terão toda informação sobre o evento disponibilizada pelo Administrador, além de poder comentar os posts.
