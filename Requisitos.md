@@ -14,6 +14,8 @@ Para os requisitos funcionais a aplicação conta até o momento com os seguinte
 
 ***
 
+Respectivamente com os requisitos não funcionais:
+
 ### Requisitos Não Funcionais (RNF)
 
 * **[RNF01]:** Usuário terá acesso ao Sistema sem precisar de um *login*, mas não poderão interagir com o mesmo, apenas visualizar suas informações;
