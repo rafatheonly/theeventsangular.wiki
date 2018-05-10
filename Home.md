@@ -1,38 +1,28 @@
-![logo_fecomercio_senac](/uploads/18235c00c0fd0bd2a389a23757a8ce74/logo_fecomercio_senac.png)
+![Logo Faculdade Senac](https://www.senacrs.com.br/imagens/logo_fecomercio_senac.png)
 __________________________________________________________________________________________________________________________
 
-## **Alunos:** Rafael Souza, Michel Luz, Tiago Pereira
-## **Unidade Curricular:** Algorítimos e Programação III
-## **Professor:** Angelo Luz
+# **The Events**
+
+NOTA: essa documentação é referente a esse título, ou seja, para o The Events *front-end*, para acessar a documentação da API clique **aqui** (em construção).
+
+**Alunos:** Michel Luz e Rafael Calearo<br />
+**Unidade Curricular:** Algorítimos e Programação III<br />
+**Professor:** Angelo Luz
+
+## Objetivo Geral
+ 
+O objetivo é criar um sistema *web* em **Java** que possibilite a um administrador ou usuário postar avisos, eventos e etc. Esses *posts* conterão informações relevantes para o usuário final, como: foto, descrição, título, horário e local... Como parte do objetivo geral também será implementado (em andamento) uma **API** do tipo **RESTful** para popular o *front-end*, ou seja, esse projeto desse repositório. Para saber mais sobre a documentação do projeto API (The Events - API) acesse esse link: dasdadasdasda ou se preferir acesse a documentação.
+
+### Objetivos Específicos
+
+* Implementar uma aplicação em **Java *web***;
+* Implementar uma **API RESTful**;
+* Usar a dependência **Flyway**;
+* Usar a ferramenta **Travis CI**;
+* Interligar os dois (2) projetos o *front-end* e *back-end* através da ferramenta online **Heroku**
+* Tratar os retornos das requisições caso ocorra erros;
+* Criar uma parte para acesso ao sistema (credenciais) através de um sistema de *login*.
 __________________________________________________________________________________________________________________________
 
-## **Título:**  
-## The Events ##
-__________________________________________________________________________________________________________________________
-
-## **Proposta:** 
-Criar um Sistema *web* que possibilita ao Administrador criar eventos. Nesse Sistema, eventos terão informações como nome, data e local, o Administrador poderá criar posts informando os usuários e esses usuários secundários poderão acessar e confirmar presença e terão toda informação sobre o evento disponibilizada pelo Administrador, além de poder comentar os posts.
-______________________________________________________________________________________________________________________________________
-
-## **Requisitos:**
-
-#### Funcionais: ####
-> #### 1. Criação de eventos com suas informações;
-> #### 2. Criação de posts dentro do evento para atualização de informação;
-> #### 3. Edição de informação;
-> #### 4. Envio de E-mails para usuários sobre aproximação da data do evento (possibilidade);
-> #### 5. Relatório de membros de evento;
-> #### 6. Gerenciamento de dados de usuário (registro, edição e exclusão);
-> #### 7. Gerenciamento dos eventos (além da criação já citada, exclusão também será adicionada).
-
-
-#### Não Funcionais: ####
-> #### 1. Usuário terá acesso ao Sistema sem precisar de um *login*, mas não poderão interagir com o mesmo, apenas visualizar suas informações;
-> #### 2. Haverão dois níveis de permissão, um para o administrador e outro para os usuários secundários;
-> #### 3. A princípio, apenas o Administrador poderá criar eventos (com o desenvolver do projeto, é possível que seja implementado para usuários secundários também poderem);
-> #### 4. Para interagir com o Sistema, o usuário deverá se registrar e logar no mesmo;
-> #### 5. Usuário poderá convidar amigo, através de envio de E-mail (possibilidade);
-> #### 6. Usuário poderá avaliar evento (possibilidade);
-> #### 7. Validação para campos inválidos, como tentar criar um evento com data anterior a do dia atual;
-> #### 8. Apenas o Administrador criará eventos, a princípio, devido ao seu nível de permissão.
-
+Para a criação do projeto foram levantados os requisitos (Funcionais e Não Funcionais).<br>
+E teve sua base estruturada encima do Diagrama ER.
